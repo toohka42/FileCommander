@@ -9,7 +9,7 @@
     <ItemGroup>
         <PackageReference Include="GtkSharp" Version="3.24.24.38" />
         <PackageReference Include="PackageRestore" Version="1.0.0" />
-        <PackageReference Include="YamlDotNet" Version="13.0.2" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
     <ItemGroup>
